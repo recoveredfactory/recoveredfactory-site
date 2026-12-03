@@ -159,3 +159,20 @@ export const tagSubscriberByName = async (payload: {
   }
   await tagSubscriber({ email: payload.email, tagId });
 };
+
+/**
+ * The active subscriber behind a Kit id, or null when there is none. Anything
+ * else (Kit down, bad credentials) throws, so a caller can tell the two apart.
+ */
+export const getSubscriberEmail = async (id: string): Promise<string | null> => {
+  try {
+    const payload = (await request('GET', `/subscribers/${encodeURIComponent(id)}`)) as {
+      subscriber?: { email_address?: string; state?: string };
+    };
+    if (payload.subscriber?.state !== 'active') return null;
+    return payload.subscriber.email_address ?? null;
+  } catch (err) {
+    if (/Kit API error: 404/.test((err as Error)?.message ?? '')) return null;
+    throw err;
+  }
+};

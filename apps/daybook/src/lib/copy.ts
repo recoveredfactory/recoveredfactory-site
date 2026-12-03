@@ -60,6 +60,23 @@ const en = {
       flip: 'Flip through',
       fold: 'Close',
     },
+    pulse: {
+      // TODO(david): drafts.
+      title: 'Thanks for telling us.',
+      heard: { useful: 'You said: useful.', toomuch: 'You said: too much.', missing: 'You said: missing something.' },
+      ask: {
+        useful: 'What did you use it for?',
+        toomuch: 'What could we cut?',
+        missing: 'What did we miss?',
+      },
+      optional: 'Optional. We read every one.',
+      send: 'Send',
+      sent: 'Got it. Thank you.',
+      error: 'That did not save. Reply to the email instead and we’ll see it.',
+      invalid: 'This link is incomplete. Reply to the email instead and we’ll see it.',
+      privacy: 'Your answer is saved with your subscription. We publish only the counts, and never quote you by name without asking.',
+      noscript: 'Saving your answer needs JavaScript. Or just reply to the email.',
+    },
     footer: {
       project:
         'Immigration Daybook is a project of <a href="https://recoveredfactory.net/en">Recovered Factory</a>. Edited by David Eads.',
@@ -150,6 +167,22 @@ const es: Copy = {
       inSlides: (n: number) => `Esta edición en ${n} diapositivas`,
       flip: 'Hojéalas',
       fold: 'Cerrar',
+    },
+    pulse: {
+      title: 'Gracias por contarnos.',
+      heard: { useful: 'Dijiste: útil.', toomuch: 'Dijiste: demasiado.', missing: 'Dijiste: faltó algo.' },
+      ask: {
+        useful: '¿Para qué te sirvió?',
+        toomuch: '¿Qué podríamos quitar?',
+        missing: '¿Qué nos faltó?',
+      },
+      optional: 'Opcional. Leemos todas las respuestas.',
+      send: 'Enviar',
+      sent: 'Recibido. Gracias.',
+      error: 'No se guardó. Responde al correo y lo veremos.',
+      invalid: 'Este enlace está incompleto. Responde al correo y lo veremos.',
+      privacy: 'Tu respuesta se guarda con tu suscripción. Solo publicamos los totales y nunca te citamos por nombre sin preguntarte.',
+      noscript: 'Para guardar tu respuesta hace falta JavaScript. O responde al correo.',
     },
     footer: {
       project:

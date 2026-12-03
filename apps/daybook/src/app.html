@@ -4,6 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- The pulse link carries a Kit subscriber id. Take the query off the URL
+         before umami (deferred) reads it; the page has it from the server. -->
+    <script>
+      if (/^\/(en|es)\/pulse\/?$/.test(location.pathname))
+        history.replaceState(history.state, '', location.pathname);
+    </script>
     <!-- The Daybook's own umami website, since 2026-09-15. Before that it
          reported into recoveredfactory.net's, told apart only by hostname. -->
     <script
