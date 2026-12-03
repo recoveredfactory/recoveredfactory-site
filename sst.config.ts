@@ -197,7 +197,9 @@ export default $config({
             },
           }
         : {}),
+      link: pulseBucket ? [pulseBucket] : [],
       environment: {
+        PULSE_BUCKET: pulseBucket?.name ?? "",
         PUBLIC_STAGE: stage,
         PUBLIC_SITE_URL: daybookDomain
           ? `https://${daybookDomain}`
