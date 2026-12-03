@@ -181,6 +181,11 @@ export default $config({
     const daybookDomain =
       stage === "prod" ? DAYBOOK_DOMAIN : stage === "staging" ? DAYBOOK_STAGE_DOMAIN : undefined;
 
+    // Readers' answers to the one-tap pulse at the foot of the email. Private:
+    // the objects hold Kit subscriber ids and what people wrote. Prod only, so a
+    // `--target Daybook` staging deploy never depends on it.
+    const pulseBucket = stage === "prod" ? new sst.aws.Bucket("DaybookPulse") : undefined;
+
     const daybook = new sst.aws.SvelteKit("Daybook", {
       path: "apps/daybook",
       ...(daybookDomain
@@ -223,6 +228,7 @@ export default $config({
       domain: siteDomain,
       daybookUrl: daybook.url,
       daybookDomain,
+      daybookPulseBucket: pulseBucket?.name,
     };
   },
 });
