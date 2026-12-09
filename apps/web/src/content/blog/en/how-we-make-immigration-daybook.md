@@ -29,7 +29,7 @@ PromptQL is a shared AI workspace: a bot that connects to your databases and API
 Leveraging the platform’s native features, we also built a wiki. The database holds the reporting; the wiki holds what we’ve learned about the beat and how I want to cover it. Both shape what ends up on my phone. First, the reporting.
 
 <figure class="mx-auto my-8" style="max-width: 30rem">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 933" role="img" aria-label="One night of Immigration Daybook, from the evening searches to the web pages, social posts and email, with the six points where the editor decides" font-family="Inter, system-ui, sans-serif"><defs>
+<svg xmlns="http://www.w3.org/2000/svg" class="rf-fig" viewBox="0 0 500 933" role="img" aria-label="One night of Immigration Daybook, from the evening searches to the web pages, social posts and email, with the six points where the editor decides" font-family="Inter, system-ui, sans-serif"><style>@media (max-width:640px){svg.rf-fig text[font-size="11"]{font-size:12px}svg.rf-fig text[font-size="12"]{font-size:13px}svg.rf-fig text[font-size="12.5"]{font-size:13.5px}svg.rf-fig text[font-size="13"]{font-size:14px}svg.rf-fig text[font-size="14"]{font-size:15px}svg.rf-fig text[font-size="15"]{font-size:16px}}</style><defs>
 <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
 <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d81f48"/></marker>
 </defs><defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker></defs><text x="8" y="22" font-size="14" font-weight="700" fill="#1e293b">The system</text><text x="283" y="22" font-size="14" font-weight="700" fill="#d81f48">The editor decides</text><rect x="8" y="36" width="260" height="102" rx="8" fill="#ebe7dc"/><text x="20" y="57" font-size="11" font-weight="700" letter-spacing="1.4" fill="#5b6677">INGEST</text><rect x="8" y="152" width="260" height="368" rx="8" fill="#ebe7dc"/><text x="20" y="173" font-size="11" font-weight="700" letter-spacing="1.4" fill="#5b6677">DESK, IN PROMPTQL</text><rect x="8" y="534" width="260" height="304" rx="8" fill="#ebe7dc"/><text x="20" y="555" font-size="11" font-weight="700" letter-spacing="1.4" fill="#5b6677">PUBLISH</text><rect x="20" y="68" width="236" height="58" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="33" y="93" font-size="15" font-weight="700" fill="#1e293b">Ingest</text><text x="33" y="112" font-size="12.5" fill="#5b6677">Searches → 507 candidate items</text><rect x="20" y="184" width="236" height="58" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="33" y="209" font-size="15" font-weight="700" fill="#1e293b">Menu</text><text x="33" y="228" font-size="12.5" fill="#5b6677">Numbered options for the editor</text><rect x="20" y="308" width="236" height="76" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="33" y="333" font-size="15" font-weight="700" fill="#1e293b">English draft</text><text x="33" y="352" font-size="12.5" fill="#5b6677">Composer drafts the picks,</text><text x="33" y="368" font-size="12.5" fill="#5b6677">then revises on request</text><rect x="20" y="450" width="236" height="58" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="33" y="475" font-size="15" font-weight="700" fill="#1e293b">Spanish draft</text><text x="33" y="494" font-size="12.5" fill="#5b6677">Written from the locked English</text><rect x="20" y="566" width="236" height="58" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="33" y="591" font-size="15" font-weight="700" fill="#1e293b">Publish</text><text x="33" y="610" font-size="12.5" fill="#5b6677">Record saved to cloud storage</text><rect x="20" y="658" width="112.0" height="76" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="33" y="683" font-size="15" font-weight="700" fill="#1e293b">Web</text><text x="33" y="702" font-size="12.5" fill="#5b6677">English and</text><text x="33" y="718" font-size="12.5" fill="#5b6677">Spanish pages</text><rect x="144.0" y="658" width="112.0" height="76" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="157.0" y="683" font-size="15" font-weight="700" fill="#1e293b">Social</text><text x="157.0" y="702" font-size="12.5" fill="#5b6677">Instagram,</text><text x="157.0" y="718" font-size="12.5" fill="#5b6677">Facebook</text><rect x="20" y="768" width="236" height="58" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="33" y="793" font-size="15" font-weight="700" fill="#1e293b">Email</text><text x="33" y="812" font-size="12.5" fill="#5b6677">Drafted with links to both</text><path d="M216 126V182" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><path d="M76.0 624V656" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><path d="M76.0 734V766" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><path d="M200.0 624V656" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><path d="M200.0 734V766" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><path d="M256 224H294V264.0" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/><path d="M294 286.0V324H258" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><path d="M258 346.0H281" fill="none" stroke="#1e293b" stroke-width="2" marker-start="url(#k)" marker-end="url(#k)"/><path d="M256 368H294V407.0" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/><path d="M294 429.0V468H258" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><path d="M256 490H294V526.0" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/><path d="M294 548.0V584H258" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><path d="M258 696.0H281" fill="none" stroke="#1e293b" stroke-width="2" marker-start="url(#k)" marker-end="url(#k)"/><path d="M256 808H294V849" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/><circle cx="294" cy="275.0" r="11" fill="#d81f48"/><text x="294" y="279.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">1</text><text x="314" y="274.0" font-size="14" font-weight="700" fill="#d81f48">Curates the edition</text><text x="314" y="290.0" font-size="12.5" fill="#5b6677">picks stories from the menu</text><circle cx="294" cy="346.0" r="11" fill="#d81f48"/><text x="294" y="350.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">2</text><text x="314" y="345.0" font-size="14" font-weight="700" fill="#d81f48">Works the draft</text><text x="314" y="361.0" font-size="12.5" fill="#5b6677">enrich, fact-check, repeat</text><circle cx="294" cy="418.0" r="11" fill="#d81f48"/><text x="294" y="422.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">3</text><text x="314" y="417.0" font-size="14" font-weight="700" fill="#d81f48">Locks the English</text><text x="314" y="433.0" font-size="12.5" fill="#5b6677">when the draft is right</text><circle cx="294" cy="537.0" r="11" fill="#d81f48"/><text x="294" y="541.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">4</text><text x="314" y="536.0" font-size="14" font-weight="700" fill="#d81f48">Edits the Spanish</text><text x="314" y="552.0" font-size="12.5" fill="#5b6677">then asks to publish both</text><circle cx="294" cy="696.0" r="11" fill="#d81f48"/><text x="294" y="700.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">5</text><text x="314" y="695.0" font-size="14" font-weight="700" fill="#d81f48">Checks page and deck</text><text x="314" y="711.0" font-size="12.5" fill="#5b6677">then says “broadcast”</text><circle cx="294" cy="860" r="11" fill="#d81f48"/><text x="294" y="864.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">6</text><text x="314" y="859" font-size="14" font-weight="700" fill="#d81f48">Schedules the email</text><text x="314" y="875" font-size="12.5" fill="#5b6677">nothing sends on its own</text><text x="8" y="904" font-size="12" fill="#5b6677">Slides are rendered by a GitHub Action from the saved record:</text><text x="8" y="921" font-size="12" fill="#5b6677">no model call, no deploy.</text></svg>
@@ -61,13 +61,16 @@ The ingester keeps the articles, their sources and the day’s groupings in Post
 When the night’s reporting is ready, the ingester creates a fresh desk in PromptQL for that edition. The desk is a conversation, but its first substantial piece of work is a memo produced by a saved program. The program reads the ranked handoff, recent editions and the relevant guidance in the project wiki provided by PromptQL. The memo gives me an executive summary, a handful of candidates for the lead sections and a longer menu for the *Around the system* roundup. Code adds a numbered calendar menu separately. The numbers let me make selections without typing out headlines or moving between a bunch of tabs.
 
 <figure class="mx-auto my-8" style="max-width: 48rem">
-  <img
-    src="/images/daybook-promptql/memo.png"
-    alt="The PromptQL desk for the Dec. 2 edition: the conversation on the left and the memo on the right, with its executive summary and numbered candidate stories."
-    class="w-full rounded border border-slate-200"
-    loading="lazy"
-    decoding="async"
-  />
+  <picture>
+    <source media="(max-width: 640px)" srcset="/images/daybook-promptql/memo-m.png" />
+    <img
+      src="/images/daybook-promptql/memo.png"
+      alt="The PromptQL desk for the Dec. 2 edition: the conversation on the left and the memo on the right, with its executive summary and numbered candidate stories."
+      class="w-full rounded border border-slate-200"
+      loading="lazy"
+      decoding="async"
+    />
+  </picture>
   <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The desk for the Dec. 2 edition. The memo opens beside the conversation, with each candidate story numbered.</figcaption>
 </figure>
 
@@ -93,7 +96,7 @@ The wiki is hand-curated and machine-managed. When an edit points to a rule wort
 </figure>
 
 <figure class="mx-auto my-8" style="max-width: 34rem">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 502" role="img" aria-label="Edits at the desk go three places: a draft edit stays in tonight's edition, a calendar correction is saved to the news database, and a rule reaches the wiki only when the editor adds it" font-family="Inter, system-ui, sans-serif"><defs>
+<svg xmlns="http://www.w3.org/2000/svg" class="rf-fig" viewBox="0 0 500 502" role="img" aria-label="Edits at the desk go three places: a draft edit stays in tonight's edition, a calendar correction is saved to the news database, and a rule reaches the wiki only when the editor adds it" font-family="Inter, system-ui, sans-serif"><style>@media (max-width:640px){svg.rf-fig text[font-size="11"]{font-size:12px}svg.rf-fig text[font-size="12"]{font-size:13px}svg.rf-fig text[font-size="12.5"]{font-size:13.5px}svg.rf-fig text[font-size="13"]{font-size:14px}svg.rf-fig text[font-size="14"]{font-size:15px}svg.rf-fig text[font-size="15"]{font-size:16px}}</style><defs>
 <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker>
 <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d81f48"/></marker>
 </defs><defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1e293b"/></marker><marker id="kr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d81f48"/></marker></defs><rect x="8" y="8" width="484" height="124" rx="8" fill="#ebe7dc"/><text x="20" y="29" font-size="11" font-weight="700" letter-spacing="1.4" fill="#5b6677">KEPT FOR LATER EDITIONS</text><rect x="96" y="232" width="308" height="262" rx="8" fill="#ebe7dc"/><text x="110" y="253" font-size="11" font-weight="700" letter-spacing="1.4" fill="#5b6677">TONIGHT</text><rect x="20" y="40" width="208" height="80" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="33" y="65" font-size="15" font-weight="700" fill="#1e293b">News database</text><text x="33" y="84" font-size="12.5" fill="#5b6677">Articles, sources, groupings,</text><text x="33" y="100" font-size="12.5" fill="#5b6677">calendar watch items</text><rect x="272" y="40" width="208" height="80" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="285" y="65" font-size="15" font-weight="700" fill="#1e293b">Wiki</text><text x="285" y="84" font-size="12.5" fill="#5b6677">400+ pages of beat notes</text><text x="285" y="100" font-size="12.5" fill="#5b6677">and desk rules</text><rect x="110" y="264" width="280" height="60" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="123" y="289" font-size="15" font-weight="700" fill="#1e293b">The desk</text><text x="123" y="308" font-size="12.5" fill="#5b6677">Where the editor works on the edition</text><rect x="110" y="420" width="280" height="60" rx="6" fill="#fdfcf8" stroke="#1e293b" stroke-width="1.5"/><text x="123" y="445" font-size="15" font-weight="700" fill="#1e293b">Tonight’s edition record</text><text x="123" y="464" font-size="12.5" fill="#5b6677">What the site, slides and email read</text><path d="M190 120V262" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><text x="198" y="150" font-size="12.5" font-weight="400" text-anchor="start" fill="#1e293b">reporting</text><path d="M310 120V262" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" marker-end="url(#k)"/><text x="302" y="212" font-size="12.5" font-weight="400" text-anchor="end" fill="#1e293b">guidance</text><path d="M110 294H56V122" fill="none" stroke="#d81f48" stroke-width="2" stroke-linejoin="round" marker-end="url(#kr)"/><text x="66" y="172" font-size="12.5" font-weight="600" text-anchor="start" fill="#d81f48">A calendar fix:</text><text x="66" y="188" font-size="12.5" font-weight="600" text-anchor="start" fill="#d81f48">new wording, a</text><text x="66" y="204" font-size="12.5" font-weight="600" text-anchor="start" fill="#d81f48">new item, the list</text><path d="M390 294H444V122" fill="none" stroke="#d81f48" stroke-width="2" stroke-linejoin="round" marker-end="url(#kr)" stroke-dasharray="6 4"/><text x="434" y="172" font-size="12.5" font-weight="600" text-anchor="end" fill="#d81f48">A rule: the desk</text><text x="434" y="188" font-size="12.5" font-weight="600" text-anchor="end" fill="#d81f48">drafts it, the</text><text x="434" y="204" font-size="12.5" font-weight="600" text-anchor="end" fill="#d81f48">editor adds it</text><path d="M250 324V418" fill="none" stroke="#d81f48" stroke-width="2" stroke-linejoin="round" marker-end="url(#kr)"/><text x="262" y="364" font-size="12.5" font-weight="600" text-anchor="start" fill="#d81f48">A cut, a rewrite, a link:</text><text x="262" y="380" font-size="12.5" font-weight="600" text-anchor="start" fill="#d81f48">stays in this edition</text></svg>
@@ -111,13 +114,16 @@ The composer checks the links in the draft against the URLs it was given. That c
 Take the [December 2 edition](https://immigrationdaybook.com/en/2026-12-02). CBS Texas reported on Dallas County’s agreement with ICE. Univision Houston reported on a separate agreement in Harris County. This is what the language-neutral corpus buys me: I could put the two local accounts side by side for readers of either edition. But the draft called Harris County “neighboring.” I flagged that when I read it: Dallas and Harris counties don’t share a border. The AI validator flagged it too. Both source links were in order; it was the word connecting the stories that I needed to cut.
 
 <figure class="mx-auto my-8" style="max-width: 36rem">
-  <img
-    src="/images/daybook-promptql/chat-neighboring.png"
-    alt="The desk reports that the English draft is ready and flags that the lead calls Harris County “neighboring,” though Harris and Dallas counties don’t border each other. David Eads replies that he saw it too."
-    class="w-full rounded border border-slate-200"
-    loading="lazy"
-    decoding="async"
-  />
+  <picture>
+    <source media="(max-width: 640px)" srcset="/images/daybook-promptql/chat-neighboring-m.png" />
+    <img
+      src="/images/daybook-promptql/chat-neighboring.png"
+      alt="The desk reports that the English draft is ready and flags that the lead calls Harris County “neighboring,” though Harris and Dallas counties don’t border each other. David Eads replies that he saw it too."
+      class="w-full rounded border border-slate-200"
+      loading="lazy"
+      decoding="async"
+    />
+  </picture>
   <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The “neighboring” flag on Dec. 2, and my reply.</figcaption>
 </figure>
 
@@ -148,24 +154,30 @@ The useful thing about having a finished record is that it isn’t trapped in th
 The social posts go next, after I’ve reviewed the rendered slides and given the go-ahead. Once the actual post links are back, the desk uses them to prepare the English email as an unscheduled draft in Kit. Scheduling is a separate decision. On December 2, after the draft was ready, I asked the desk to schedule it for 9:30 a.m., and it did. There’s no automatic send when I publish. The Spanish edition goes to the website and social; there’s no Spanish email in this workflow.
 
 <figure class="mx-auto my-8" style="max-width: 36rem">
-  <img
-    src="/images/daybook-promptql/chat-schedule.png"
-    alt="David Eads asks the desk to schedule the Kit draft for 9:30. The desk replies that the English Daybook email is scheduled for 9:30 a.m. Bogotá time."
-    class="w-full rounded border border-slate-200"
-    loading="lazy"
-    decoding="async"
-  />
+  <picture>
+    <source media="(max-width: 640px)" srcset="/images/daybook-promptql/chat-schedule-m.png" />
+    <img
+      src="/images/daybook-promptql/chat-schedule.png"
+      alt="David Eads asks the desk to schedule the Kit draft for 9:30. The desk replies that the English Daybook email is scheduled for 9:30 a.m. Bogotá time."
+      class="w-full rounded border border-slate-200"
+      loading="lazy"
+      decoding="async"
+    />
+  </picture>
   <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">Scheduling the email is its own request.</figcaption>
 </figure>
 
 <figure class="mx-auto my-8" style="max-width: 28rem">
-  <img
-    src="/images/daybook-promptql/kit-email.png"
-    alt="The Dec. 2 Immigration Daybook email as it appears in Kit, with links to the web edition and the Instagram edition above the first story."
-    class="w-full rounded border border-slate-200"
-    loading="lazy"
-    decoding="async"
-  />
+  <picture>
+    <source media="(max-width: 640px)" srcset="/images/daybook-promptql/kit-email-m.png" />
+    <img
+      src="/images/daybook-promptql/kit-email.png"
+      alt="The Dec. 2 Immigration Daybook email as it appears in Kit, with links to the web edition and the Instagram edition above the first story."
+      class="w-full rounded border border-slate-200"
+      loading="lazy"
+      decoding="async"
+    />
+  </picture>
   <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The Dec. 2 email in Kit. The links at the top point to the web edition and the Instagram post.</figcaption>
 </figure>
 
@@ -178,13 +190,16 @@ Sometimes a document shows the change better than we can describe it. I can give
 The desk shows me the actual rendered deck: every slide’s words, in order, with a link to its image. I can reply with an edit by slide number. Republishing updates the deck from the same record. Then I say “broadcast.” I still add music by hand in the Instagram app. It’s a small reminder that the most efficient workflow isn’t always the one that automates the last click.
 
 <figure class="mx-auto my-8" style="max-width: 48rem">
-  <img
-    src="/images/daybook-promptql/deck.png"
-    alt="The rendered carousel preview beside the conversation: each slide’s headline, text and sources in order, with a link to its image."
-    class="w-full rounded border border-slate-200"
-    loading="lazy"
-    decoding="async"
-  />
+  <picture>
+    <source media="(max-width: 640px)" srcset="/images/daybook-promptql/deck-m.png" />
+    <img
+      src="/images/daybook-promptql/deck.png"
+      alt="The rendered carousel preview beside the conversation: each slide’s headline, text and sources in order, with a link to its image."
+      class="w-full rounded border border-slate-200"
+      loading="lazy"
+      decoding="async"
+    />
+  </picture>
   <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The deck preview: every slide’s words, in order, each with a link to its image.</figcaption>
 </figure>
 
