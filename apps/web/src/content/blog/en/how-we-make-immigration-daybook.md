@@ -208,7 +208,7 @@ The desk shows me the actual rendered deck: every slide’s words, in order, wit
 
 ## Why build it this way?
 
-The bigger advantage is scope. I can follow national and local outlets, both languages, government documents and publications that cover a particular industry or corner of the law. The reporting doesn’t all reach me through the same national outlets, and it doesn’t have to wait for a local story to go national before it shows up on the desk. When a claim seems to be everywhere, I can look for the source it traces back to and ask whether the outlets repeating it did any reporting of their own.
+The bigger advantage is scope. We can follow national and local outlets, both languages, government documents and publications that cover a particular industry or corner of the law. The reporting doesn’t all reach us through the same national outlets, and it doesn’t have to wait for a local story to go national before it shows up on the desk. When a claim seems to be everywhere, we can look for the source it traces back to and ask whether the outlets repeating it did any reporting of their own.
 
 The system can help surface those patterns. It can’t settle them. A cluster of stories is a reason to look, not a count of independent confirmations. And the scope of the database is still bounded by the outlets and queries we watch, what the search services return and what we can extract from their results. That’s another reason the source links matter. I want to be able to see what we found and what we relied on, rather than take a ranking as a verdict.
 
