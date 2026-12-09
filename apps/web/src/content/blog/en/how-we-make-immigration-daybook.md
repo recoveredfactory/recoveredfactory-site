@@ -60,6 +60,17 @@ The ingester keeps the articles, their sources and the day’s groupings in Post
 
 When the night’s reporting is ready, the ingester creates a fresh desk in PromptQL for that edition. The desk is a conversation, but its first substantial piece of work is a memo produced by a saved program. The program reads the ranked handoff, recent editions and the relevant guidance in the project wiki provided by PromptQL. The memo gives me an executive summary, a handful of candidates for the lead sections and a longer menu for the *Around the system* roundup. Code adds a numbered calendar menu separately. The numbers let me make selections without typing out headlines or moving between a bunch of tabs.
 
+<figure class="mx-auto my-8" style="max-width: 48rem">
+  <img
+    src="/images/daybook-promptql/memo.png"
+    alt="The PromptQL desk for the Dec. 2 edition: the conversation on the left and the memo on the right, with its executive summary and numbered candidate stories."
+    class="w-full rounded border border-slate-200"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The desk for the Dec. 2 edition. The memo opens beside the conversation, with each candidate story numbered.</figcaption>
+</figure>
+
 The memo can use signals such as freshness, volume and the presence of a primary document. None of them decides what leads. A heavily covered story may matter, but it may also be the same reporting repeated everywhere. A procedural decision that makes an appeal deadline shorter could have more practical consequences than a louder story. I want the memo to help me ask: What changed? Is this actually new? What can I say based on the reporting I have? What did I already tell readers yesterday?
 
 The desk is where slop gets filtered by judgment. Its instructions say to prefer original reporting, primary documents, established outlets and analysis from people who practice immigration law, even when their posts also market the firm. They say to avoid rewrites and aggregators, keyword-stuffed “complete guide” pages and content-farm posts about studying abroad or finding a job. The memo can use one of those only if it’s the only source for something, and then it has to say so.
@@ -69,6 +80,17 @@ Republished copies count as one source, and the link goes to the original we can
 A fresh desk doesn’t mean starting from scratch. We’ve built a PromptQL wiki of more than 400 pages: part beat notebook, part desk manual. One page explains what a 287(g) agreement lets a sheriff’s office do. Another tells the desk to prefer the local reporter who read the agreement over a site that rewrote the reporter’s story. That’s some of what makes the Daybook good. The model doesn’t have to guess what I mean by a good source every night, it has my detailed notes and information to learn from.
 
 The wiki is hand-curated and machine-managed. When an edit points to a rule worth keeping, PromptQL can draft the change and link it to the relevant pages. I review the wording and decide whether it belongs. Cutting a story tonight is one thing; telling every future memo  to skip that outlet is another. The memo and draft programs each fetch the current Daybook guidance before they ask a model to write. It took a few weeks of teaching before the memo started giving me the kinds of choices I wanted to make. It also took some deleting. One sprawling wiki page of 40-odd sections became a handful of shorter pages on the desk, composition, editorial rules and the calendar. Putting every past decision in the instructions wasn’t making the next decision easier.
+
+<figure class="mx-auto my-8" style="max-width: 30rem">
+  <img
+    src="/images/daybook-promptql/wiki-update.png"
+    alt="Two wiki update cards in the PromptQL conversation, each naming the page it changes and marked “Added to wiki by David Eads.”"
+    class="w-full rounded border border-slate-200"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">Two rule changes the desk drafted. Neither reached the wiki until I added it.</figcaption>
+</figure>
 
 <figure class="mx-auto my-8" style="max-width: 34rem">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 502" role="img" aria-label="Edits at the desk go three places: a draft edit stays in tonight's edition, a calendar correction is saved to the news database, and a rule reaches the wiki only when the editor adds it" font-family="Inter, system-ui, sans-serif"><defs>
@@ -87,6 +109,17 @@ The composer starts from the approved plan and pulls in the article text and lin
 The composer checks the links in the draft against the URLs it was given. That catches an invented URL, but it can’t tell me whether a sentence is true. For that I do a verification round: I read the draft against the reporting, and an AI validator checks the claims, too.
 
 Take the [December 2 edition](https://immigrationdaybook.com/en/2026-12-02). CBS Texas reported on Dallas County’s agreement with ICE. Univision Houston reported on a separate agreement in Harris County. This is what the language-neutral corpus buys me: I could put the two local accounts side by side for readers of either edition. But the draft called Harris County “neighboring.” I flagged that when I read it: Dallas and Harris counties don’t share a border. The AI validator flagged it too. Both source links were in order; it was the word connecting the stories that I needed to cut.
+
+<figure class="mx-auto my-8" style="max-width: 36rem">
+  <img
+    src="/images/daybook-promptql/chat-neighboring.png"
+    alt="The desk reports that the English draft is ready and flags that the lead calls Harris County “neighboring,” though Harris and Dallas counties don’t border each other. David Eads replies that he saw it too."
+    class="w-full rounded border border-slate-200"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The “neighboring” flag on Dec. 2, and my reply.</figcaption>
+</figure>
 
 I edit the draft for substance, language, emphasis and links. If I cut a section, the system shouldn’t restore it to satisfy a template. If I add a link from outside the corpus, it should stay in the edition. The version I’ve edited is the one we work from, not a fresh model rewrite of it. Without that rule, every composition will change the language and links, which is a recipe for instability and recurring mistakes.
 
@@ -114,6 +147,28 @@ The useful thing about having a finished record is that it isn’t trapped in th
 
 The social posts go next, after I’ve reviewed the rendered slides and given the go-ahead. Once the actual post links are back, the desk uses them to prepare the English email as an unscheduled draft in Kit. Scheduling is a separate decision. On December 2, after the draft was ready, I asked the desk to schedule it for 9:30 a.m., and it did. There’s no automatic send when I publish. The Spanish edition goes to the website and social; there’s no Spanish email in this workflow.
 
+<figure class="mx-auto my-8" style="max-width: 36rem">
+  <img
+    src="/images/daybook-promptql/chat-schedule.png"
+    alt="David Eads asks the desk to schedule the Kit draft for 9:30. The desk replies that the English Daybook email is scheduled for 9:30 a.m. Bogotá time."
+    class="w-full rounded border border-slate-200"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">Scheduling the email is its own request.</figcaption>
+</figure>
+
+<figure class="mx-auto my-8" style="max-width: 28rem">
+  <img
+    src="/images/daybook-promptql/kit-email.png"
+    alt="The Dec. 2 Immigration Daybook email as it appears in Kit, with links to the web edition and the Instagram edition above the first story."
+    class="w-full rounded border border-slate-200"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The Dec. 2 email in Kit. The links at the top point to the web edition and the Instagram post.</figcaption>
+</figure>
+
 The carousel goes to Instagram and Facebook in English and Spanish. It carries the day’s top stories, a 287(g) map, the calendar and a link back to the edition. When I publish to the web, a GitHub Action renders the slides from the published record in a headless browser. Rendering doesn’t need another model call.
 
 The story slides are written with the edition: a headline, a couple of sentences and the names of the outlets that did the reporting. There’s no need for “CNN reports that…” when the sources are listed right underneath. The [287(g) Watch](https://287g.recoveredfactory.net) slide uses our tracker to map agencies that signed new agreements and show how long it’s been since ICE last updated its public list. The two measures aren’t interchangeable: a quiet stretch on the federal list doesn’t necessarily mean nobody signed. The calendar slides use the short lines from the watch items. The closing slide is fixed.
@@ -121,6 +176,17 @@ The story slides are written with the edition: a headline, a couple of sentences
 Sometimes a document shows the change better than we can describe it. I can give the renderer a PDF and the line I want readers to see. It finds that line, crops around it so there’s a little context and highlights the words. I pick at most one document per edition. If I don’t have one worth showing, I stick with text set large enough to read on a phone.
 
 The desk shows me the actual rendered deck: every slide’s words, in order, with a link to its image. I can reply with an edit by slide number. Republishing updates the deck from the same record. Then I say “broadcast.” I still add music by hand in the Instagram app. It’s a small reminder that the most efficient workflow isn’t always the one that automates the last click.
+
+<figure class="mx-auto my-8" style="max-width: 48rem">
+  <img
+    src="/images/daybook-promptql/deck.png"
+    alt="The rendered carousel preview beside the conversation: each slide’s headline, text and sources in order, with a link to its image."
+    class="w-full rounded border border-slate-200"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The deck preview: every slide’s words, in order, each with a link to its image.</figcaption>
+</figure>
 
 ## Why build it this way?
 
