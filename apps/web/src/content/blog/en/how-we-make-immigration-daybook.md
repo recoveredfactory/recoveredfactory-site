@@ -85,13 +85,16 @@ A fresh desk doesn’t mean starting from scratch. We’ve built a PromptQL wiki
 The wiki is hand-curated and machine-managed. When an edit points to a rule worth keeping, PromptQL can draft the change and link it to the relevant pages. I review the wording and decide whether it belongs. Cutting a story tonight is one thing; telling every future memo  to skip that outlet is another. The memo and draft programs each fetch the current Daybook guidance before they ask a model to write. It took a few weeks of teaching before the memo started giving me the kinds of choices I wanted to make. It also took some deleting. One sprawling wiki page of 40-odd sections became a handful of shorter pages on the desk, composition, editorial rules and the calendar. Putting every past decision in the instructions wasn’t making the next decision easier.
 
 <figure class="mx-auto my-8" style="max-width: 30rem">
-  <img
-    src="/images/daybook-promptql/wiki-update.png"
-    alt="Two wiki update cards in the PromptQL conversation, each naming the page it changes and marked “Added to wiki by David Eads.”"
-    class="w-full rounded border border-slate-200"
-    loading="lazy"
-    decoding="async"
-  />
+  <picture>
+    <source media="(max-width: 640px)" srcset="/images/daybook-promptql/wiki-update-m.png" />
+    <img
+      src="/images/daybook-promptql/wiki-update.png"
+      alt="Two wiki update cards in the PromptQL conversation, each naming the page it changes and marked “Added to wiki by David Eads.”"
+      class="w-full rounded border border-slate-200"
+      loading="lazy"
+      decoding="async"
+    />
+  </picture>
   <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">Two rule changes the desk drafted. Neither reached the wiki until I added it.</figcaption>
 </figure>
 
