@@ -203,7 +203,7 @@ The desk shows me the actual rendered deck: every slide’s words, in order, wit
       decoding="async"
     />
   </picture>
-  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The deck preview: every slide’s words, in order, each with a link to its image.</figcaption>
+  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The deck preview includes copy and image previews.</figcaption>
 </figure>
 
 ## Why build it this way?
