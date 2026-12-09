@@ -1,15 +1,17 @@
 ---
 id: "how-we-make-immigration-daybook"
 title: "How we make Immigration Daybook with a custom news database and PromptQL"
-date: "2026-12-04"
+date: "2026-12-09"
 description: "The Immigration Daybook newsletter is an experiment in producing high-quality, accurate and useful algorithmic content. Here’s how it works."
 type: "post"
 byline: "David Eads"
+editors:
+  - "Tory Lysik"
 tags:
   - "field-notes"
   - "immigration"
 lang: "en"
-draft: true
+previewImage: "/images/how-we-make-daybook-og.jpg"
 ---
 
 The Immigration Daybook newsletter is an experiment in producing high-quality, accurate and useful algorithmic content. A lot of AI content is slop. Our goal is to make something nutritious.
@@ -25,6 +27,17 @@ Then I publish the [Daybook](https://immigrationdaybook.com/) to the web, social
 We built the database that supplies the menu and the editorial desk in [PromptQL](https://promptql.io/). I use their web interface, mobile app, and MCP inside of Claude Code to edit each edition.
 
 PromptQL is a shared AI workspace: a bot that connects to your databases and APIs, builds its own tools to work with them and keeps what it learns. Ours reads the news database, runs the programs that write the memo and the draft, and takes my edits in a conversation.
+
+<figure class="mx-auto my-8" style="max-width: 20rem">
+  <img
+    src="/images/daybook-promptql/app-desk.png"
+    alt="The PromptQL Android app showing the desk for the Dec. 9 edition: the opening message from the ingester and PromptQL’s reply that it will run the desk memo and hold composition until the edition is locked."
+    class="w-full rounded border border-slate-200"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">The night’s desk opening in the PromptQL Android app.</figcaption>
+</figure>
 
 Leveraging the platform’s native features, we also built a wiki. The database holds the reporting; the wiki holds what we’ve learned about the beat and how I want to cover it. Both shape what ends up on my phone. First, the reporting.
 
