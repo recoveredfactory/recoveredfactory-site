@@ -11,7 +11,7 @@ tags:
   - "field-notes"
   - "immigration"
 lang: "en"
-previewImage: "/images/how-we-make-daybook-og.jpg"
+previewImage: "/images/how-we-make-daybook-workflow.jpg"
 ---
 
 The Immigration Daybook newsletter is an experiment in producing high-quality, accurate and useful algorithmic content. A lot of AI content is slop. Our goal is to make something nutritious.
