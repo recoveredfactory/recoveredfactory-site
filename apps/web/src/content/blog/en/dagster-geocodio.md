@@ -11,6 +11,7 @@ lang: "en"
 previewImage: "/images/dagster-geocodio-preview.jpg"
 # Geocodio's URL for this post, once it exists (rel=canonical points there):
 canonicalUrl: ""
+wideMedia: true
 draft: true
 ---
 
@@ -60,13 +61,16 @@ Dagster tracks which assets exist, when each was last materialized, and what eac
 For geocoding work, the model fits well. Your raw inputs are an asset. Your normalized addresses are an asset. Your geocoder cache is an asset. Your geocoded rows are an asset. Your joined-with-Census output is an asset. They’re all synced up using Dagster’s graph, with affordances to observe what happens at each step, test outputs, run incrementally, recover from failure, and emit notifications.
 
 <figure class="my-8">
-  <img
+  <picture>
+    <source media="(max-width: 639px)" srcset="/images/dagster-geocodio/dagster-lineage-detail.jpg" />
+    <img
     src="/images/dagster-geocodio/dagster-lineage.jpg"
     alt="The Dagster UI’s Global Asset Lineage view for the reference pipeline: ripa_stops feeds ripa_stops_clean, then geocoded_stops (4 of 5 asset checks passed), which feeds stops per district per year and stops per tract per year, then cartography."
     class="w-full rounded border border-slate-200"
     loading="lazy"
     decoding="async"
   />
+  </picture>
 </figure>
 
 Each is independently materializable, observable, and re-runnable. You can blow away the joined output and rebuild it from the cache without paying for additional geocoding lookups. Swap a normalization rule, and only the downstream half of the graph has to re-materialize. Dagster's IOManagers handle persistence, so any asset is introspectable at the storage layer with whatever tools you'd use against a DuckDB file or a parquet directly.
@@ -402,7 +406,7 @@ On the project where I geocoded 54 million rows of Chicago parking-ticket data, 
 
 In a great example of how earthy real world data can be, these tickets had been entered on little Blackberry-style keypads, and watching the ticket agents work convinced me characters were getting transposed all over the place. Without reconstructing each writer's route by badge, date, and timestamp — fields with their own integrity issues — we couldn't really know which guess was right.
 
-<figure class="my-8">
+<figure class="rf-narrow my-8">
   <img
     src="/images/dagster-geocodio/digiticket.jpg"
     alt="A Saltus Technologies digiTICKET kit: a Motorola handheld with a small physical keypad running the ticketing app, beside a Zebra portable printer."
@@ -431,13 +435,16 @@ The Census API is free and powerful, but kind of a drag. Getting something as si
 Geocodio’s ACS appends, which avoid all the extra overhead of constructing Census queries and return data in a sensible format, made it easy to add some useful Census stats to my Missouri Vehicle Stops project:
 
 <figure class="my-8">
-  <img
+  <picture>
+    <source media="(max-width: 639px)" srcset="/images/dagster-geocodio/vsr-census-panel-detail.jpg" />
+    <img
     src="/images/dagster-geocodio/vsr-census-panel.jpg"
     alt="The Census data panel on the Missouri Vehicle Stops page for Cape Girardeau, MO, from Geocodio’s jurisdiction lookup: population 40,047, median age 34.2, median household income $54,870, a race and ethnicity breakdown, and its congressional, state legislative and metro area."
     class="w-full rounded border border-slate-200"
     loading="lazy"
     decoding="async"
   />
+  </picture>
 </figure>
 
 Second, and even more powerful, the [Census append](https://www.geocod.io/docs/#census-block-tract-fips-codes-amp-msa-csa-codes) hands you FIPS codes (Census **GEOIDs)** at every standard level: block, block group, tract, county, state, plus place and metro area (MSA/CSA) codes. Those GEOIDs are the join keys for TIGER boundary files and most other federal datasets, so you can attach the polygon for any geography Census publishes without owning a spatial index or writing a single line of geopandas.
