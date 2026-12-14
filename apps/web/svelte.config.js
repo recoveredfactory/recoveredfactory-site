@@ -8,7 +8,13 @@ async function highlighter(code, lang) {
     lang: lang || 'text',
     theme: 'github-light',
   });
-  const escaped = html.replace(/`/g, '\\`').replace(/\$\{/g, '\\${');
+  // The HTML goes into a JS template literal, so escape backslashes first
+  // (regexes like \b and \d otherwise break the parse or vanish), then
+  // backticks and ${.
+  const escaped = html
+    .replace(/\\/g, '\\\\')
+    .replace(/`/g, '\\`')
+    .replace(/\$\{/g, '\\${');
   return `{@html \`${escaped}\`}`;
 }
 
