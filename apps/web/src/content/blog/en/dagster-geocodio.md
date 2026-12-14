@@ -408,7 +408,7 @@ In a great example of how earthy real world data can be, these tickets had been 
     loading="lazy"
     decoding="async"
   />
-  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">Chicago’s parking tickets were entered on handhelds like these. Image: Saltus Technologies.</figcaption>
+  <figcaption class="rf-image-caption mt-2 text-xs text-slate-500">Chicago’s parking tickets were entered on handhelds like these. Image: Saltus Technologies, via <a href="https://www.appwaresolutions.com/eu/handheld-ecitation-solution-for-police-departments-by-digiticket.html">Appware Solutions</a>.</figcaption>
 </figure>
 
 For that project, we threw out about 12% of the rows as mangled beyond our ability to geocode or scoring below an accuracy floor we'd set. Of the 88% that remained, we hand-sampled, manually reviewed, and estimated about 94% accuracy.
