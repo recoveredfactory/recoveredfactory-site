@@ -9,10 +9,9 @@ tags:
   - "field-notes"
 lang: "en"
 previewImage: "/images/dagster-geocodio-preview.jpg"
-# Geocodio's URL for this post, once it exists (rel=canonical points there):
-canonicalUrl: ""
+# rel=canonical points to Geocodio's copy:
+canonicalUrl: "https://www.geocod.io/code-and-coordinates/2026-12-14-dagster-geocodio-the-five-pillars-of-a-production-geocoding-pipeline"
 wideMedia: true
-draft: true
 ---
 
 <script>
@@ -20,7 +19,7 @@ draft: true
 </script>
 
 <aside>
-  <p><em>This post also appears on <a href="#geocodio-post-url">the Geocodio blog</a>.</em></p>
+  <p><em>This post also appears on <a href="https://www.geocod.io/code-and-coordinates/2026-12-14-dagster-geocodio-the-five-pillars-of-a-production-geocoding-pipeline">the Geocodio blog</a>.</em></p>
 </aside>
 
 Geocoding, the process of turning written addresses into geographic coordinates, is critical to all kinds of analysis. I've used it many times as a data journalist to understand geographic patterns in crime data, parking tickets, and more and learned along the way that a geocoder will happily return *something* for almost any input, including inputs that are subtly or grossly wrong. A well-built pipeline is critical for successfully integrating volume geocoding into your data systems and analysis. When we get to testing, you’ll really see why.
@@ -47,7 +46,7 @@ We're using Geocodio because their license terms unambiguously permit the sorts 
 
 There’s a [reference implementation](https://ripa.recoveredfactory.net) that geocodes and visualizes real world address data about law enforcement stops by the [San Diego Police Department](https://data.sandiego.gov/datasets/police-ripa-stops/), warts and all.
 
-<YouTubeEmbed id="" title="Dagster + Geocodio: the blueprint" poster="/images/dagster-geocodio/video-blueprint-poster.jpg" />
+<YouTubeEmbed id="A1Z_W0LlaDU" title="Dagster + Geocodio: the blueprint" poster="/images/dagster-geocodio/video-blueprint-poster.jpg" />
 
 This post uses Python, but the process is the same in other languages. We are using features available in the open source version of Dagster.
 
@@ -525,7 +524,7 @@ We've only scratched the surface of how Dagster can integrate geocoding, and I s
 
 That's why I've built a [Claude Code skill](https://github.com/Geocodio/dagster-geocodio-skill) that interviews you about your geocoding needs and integrates into your existing pipeline or sets up a fresh local + deployable/packagable pipeline with reasonable defaults if you just want to turn some spreadsheets into some coordinates and join them with Census boundaries.
 
-<YouTubeEmbed id="" title="The Dagster + Geocodio skill in action" poster="/images/dagster-geocodio/video-skill-poster.jpg" />
+<YouTubeEmbed id="8ibbw2eke4Q" title="The Dagster + Geocodio skill in action" poster="/images/dagster-geocodio/video-skill-poster.jpg" />
 
 > In the demo, the data already has coordinates, so the skill switches to reverse geocoding and skips the address cleanup. And because I asked for a map, it also builds vector tiles with tippecanoe.
 
