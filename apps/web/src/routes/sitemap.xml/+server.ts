@@ -34,6 +34,8 @@ export const GET = () => {
   // differ by design — so each alternate is resolved, not constructed.
   for (const lang of LANGS) {
     for (const post of listPosts(lang)) {
+      // A cross-post's canonical lives on another site; list only our originals.
+      if (post.meta.canonicalUrl) continue;
       const alternates = [{ lang, url: withBase(`/${lang}/${post.slug}`) }];
       for (const other of LANGS) {
         if (other === lang) continue;
