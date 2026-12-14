@@ -9,6 +9,8 @@ tags:
   - "field-notes"
 lang: "en"
 previewImage: "/images/dagster-geocodio-preview.jpg"
+# Geocodio's URL for this post, once it exists (rel=canonical points there):
+canonicalUrl: ""
 draft: true
 ---
 

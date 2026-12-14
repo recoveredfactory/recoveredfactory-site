@@ -37,7 +37,9 @@
       ? toAbsoluteUrl(getSocialImageUrl(entry.meta.previewImage))
       : null,
   );
-  const canonical = $derived(new URL(`/${data.lang}/${data.slug}`, SITE_URL).href);
+  const selfUrl = $derived(new URL(`/${data.lang}/${data.slug}`, SITE_URL).href);
+  // A cross-post names its original as canonical; everything else is its own.
+  const canonical = $derived(entry?.meta.canonicalUrl || selfUrl);
   const translationUrl = $derived(
     data.switchTo ? new URL(data.switchTo, SITE_URL).href : null,
   );
@@ -100,7 +102,7 @@
     <meta property="og:title" content={ogTitle} />
     <meta property="og:description" content={ogDescription} />
     <meta property="og:type" content={isPost ? 'article' : 'website'} />
-    <meta property="og:url" content={canonical} />
+    <meta property="og:url" content={selfUrl} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:alt" content={ogTitle} />
     {#if isPost}
@@ -116,7 +118,7 @@
     <meta name="twitter:image" content={ogImage} />
   {/if}
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang={data.lang} href={canonical} />
+  <link rel="alternate" hreflang={data.lang} href={selfUrl} />
   {#if translationUrl}
     <link rel="alternate" hreflang={otherLang} href={translationUrl} />
   {/if}

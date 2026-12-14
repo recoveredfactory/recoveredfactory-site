@@ -28,6 +28,10 @@ export type BlogMeta = {
   /** Suppress the route's stock subscribe blocks — for posts that carry their
       own, tagged for a specific newsletter rather than the house list. */
   hideSubscribe?: boolean;
+  /** Absolute URL of the original when this post is a cross-post published
+      first elsewhere. Becomes the page's rel=canonical, and the post leaves
+      our sitemap, so search engines credit the original. */
+  canonicalUrl?: string;
   /** Staged but unpublished: visible in dev and on non-prod stages only. */
   draft?: boolean;
   tags?: string[];
