@@ -32,6 +32,9 @@ export type BlogMeta = {
       first elsewhere. Becomes the page's rel=canonical, and the post leaves
       our sitemap, so search engines credit the original. */
   canonicalUrl?: string;
+  /** Let code blocks, videos and figures run wider than the text column on
+      desktop. A figure with class rf-narrow stays small. */
+  wideMedia?: boolean;
   /** Staged but unpublished: visible in dev and on non-prod stages only. */
   draft?: boolean;
   tags?: string[];

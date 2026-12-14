@@ -224,3 +224,23 @@
   border-top-left-radius: 0;
   border-top-right-radius: 0;
 }
+
+/* ── Wide media ──────────────────────────────────────── */
+/* Posts with wideMedia: true. On desktop, code blocks, videos and figures
+   run past the 42rem text column, centered on it. A figure with rf-narrow
+   stays small at every width. */
+.rf-wide-media > figure.rf-narrow {
+  max-width: min(18rem, 80%);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 1024px) {
+  .rf-wide-media > .prose-code-wrapper,
+  .rf-wide-media > figure:not(.rf-narrow) {
+    --rf-wide: min(60rem, calc(100vw - 4rem));
+    width: var(--rf-wide);
+    max-width: none;
+    margin-left: calc((100% - var(--rf-wide)) / 2);
+  }
+}
