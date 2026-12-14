@@ -18,7 +18,9 @@ draft: true
   import YouTubeEmbed from '$lib/components/YouTubeEmbed.svelte';
 </script>
 
-*This post also appears on [the Geocodio blog](#geocodio-post-url).*
+<aside>
+  <p><em>This post also appears on <a href="#geocodio-post-url">the Geocodio blog</a>.</em></p>
+</aside>
 
 Geocoding, the process of turning written addresses into geographic coordinates, is critical to all kinds of analysis. I've used it many times as a data journalist to understand geographic patterns in crime data, parking tickets, and more and learned along the way that a geocoder will happily return *something* for almost any input, including inputs that are subtly or grossly wrong. A well-built pipeline is critical for successfully integrating volume geocoding into your data systems and analysis. When we get to testing, you’ll really see why.
 
