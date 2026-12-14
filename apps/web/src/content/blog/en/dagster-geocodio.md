@@ -34,7 +34,7 @@ I find it helpful to think about geocoding pipelines in terms of five pillars. T
 
 This post covers implementing a geocoding pipeline in Dagster, a widely-used orchestration tool, using Geocodio, my favorite geocoding platform.
 
-*There's a runnable reference implementation under [reference/](https://github.com/Geocodio/dagster-geocodio-skill/tree/main/reference) and a Claude Code skill that will implement these principles into your own Dagster+Geocodio project.*
+*There's a runnable reference implementation under [reference/](https://github.com/Geocodio/dagster-geocodio-skill/tree/63d58d206df7037cb4d2bdd07162259392b149f9/reference) and a Claude Code skill that will implement these principles into your own Dagster+Geocodio project.*
 
 These pillars aren't Dagster- or Geocodio-specific — they describe any geocoding pipeline at scale. But Dagster makes them easy to implement: partitioning, asset checks, IOManagers, and sensors map nicely to the pillars below.
 
