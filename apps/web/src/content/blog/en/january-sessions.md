@@ -29,16 +29,18 @@ We'll dig into your data, find the insights no one else will, and make it sing f
 
 Free sessions are only available until Jan. 29, so book now!
 
-<figure class="rf-resized-image mx-auto my-6 max-w-xs">
-  <img
-    src="/images/january-sessions-booking.gif"
-    alt="The booking page on a phone: pick a day in January, pick a time, tap Next, enter your name and email, and tap Schedule Event."
-    width="390"
-    height="664"
-    class="w-full h-auto rounded-lg border border-slate-200"
-    loading="lazy"
-    decoding="async"
-  />
+<figure class="rf-resized-image mx-auto my-8" style="max-width: 300px;">
+  <a href="https://calendly.com/recoveredfactory/recovered-factory-intro-call?month=2027-01" style="display: block; border-radius: 22px; overflow: hidden; border: 1px solid rgba(74, 45, 74, 0.18); box-shadow: 0 18px 40px -12px rgba(40, 24, 40, 0.45), 0 4px 10px rgba(40, 24, 40, 0.12);">
+    <img
+      src="/images/january-sessions-booking-v2.gif"
+      alt="The booking page on a phone: pick a day in January, pick a time, tap Next, enter your name and email, and tap Schedule Event."
+      width="390"
+      height="664"
+      style="display: block; width: 100%; height: auto; margin: 0;"
+      loading="lazy"
+      decoding="async"
+    />
+  </a>
 </figure>
 
 **[Book your free January session](https://calendly.com/recoveredfactory/recovered-factory-intro-call?month=2027-01)**
