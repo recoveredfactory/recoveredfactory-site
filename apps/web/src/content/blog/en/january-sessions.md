@@ -1,7 +1,7 @@
 ---
 id: "january-sessions"
 title: "Want to work with us? Let's talk."
-date: "2026-12-20"
+date: "2026-12-21"
 description: "We're opening our books for January and, for a limited time, waiving our usual fee for a 60-minute session."
 type: "post"
 byline: "Tory Lysik"
@@ -11,7 +11,6 @@ tags:
   - "field-notes"
 lang: "en"
 previewImage: "/images/january-sessions-og.jpg"
-draft: true
 ---
 
 The end of the year can be a lot. So we're making one thing easy: we're opening our books for January, and for a limited time, we're waiving our usual fee for a 60-minute session.
