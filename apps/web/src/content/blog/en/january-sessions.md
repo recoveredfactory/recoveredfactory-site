@@ -8,7 +8,7 @@ byline: "Tory Lysik"
 editors:
   - "David Eads"
 tags:
-  - "announcements"
+  - "field-notes"
 lang: "en"
 draft: true
 ---
