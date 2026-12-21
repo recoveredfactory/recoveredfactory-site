@@ -21,7 +21,7 @@ Come talk to us if you need:
 - MCP servers that let AI tools work with your data so your users can ask questions in plain language, like the one we're building for a major national survey.
 - Data visualizations, including maps, interactive graphics and animations. See [recoveredfactory on Instagram](https://www.instagram.com/recoveredfactory) and [287(g) Watch](https://287g.recoveredfactory.net) for examples.
 - Custom multilingual research tools, like the ones that power [Immigration Daybook](https://immigrationdaybook.com/).
-- Site and app translation, especially Spanish. We recently launched a Spanish website and communication plan for the [Episcopal Diocese of Long Island](https://www.dioceseli.org/).
+- Site and app translation, especially Spanish. We recently launched a [Spanish website](https://www.dioceseli.org/es) and communication plan for the [Episcopal Diocese of Long Island](https://www.dioceseli.org/).
 - AI agent systems, built with frameworks like LangGraph and PydanticAI, running on platforms like Google Agentspace, or on local models when your data can't leave the building.
 - [PromptQL](https://promptql.io/), a multiuser AI agent that answers plain-language questions about your databases and business tools, with predictable costs and consistent results for your whole team. Immigration Daybook runs on it every weekday.
 
