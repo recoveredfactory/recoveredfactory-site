@@ -10,7 +10,7 @@ editors:
 tags:
   - "field-notes"
 lang: "en"
-previewImage: "/images/january-sessions-collage.webp"
+previewImage: "/images/january-sessions-og.jpg"
 draft: true
 ---
 
