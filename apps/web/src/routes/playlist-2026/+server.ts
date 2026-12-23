@@ -2,7 +2,7 @@ import { redirect } from '@sveltejs/kit';
 import { env } from '$env/dynamic/public';
 import type { RequestHandler } from './$types';
 
-// recoveredfactory.net/playlist: the link in the Christmas 2026 subscriber email, in front of the
+// recoveredfactory.net/playlist-2026: the link in the Christmas 2026 subscriber email, in front of the
 // Spotify playlist of every track we've put under a carousel or video. Temporary (302) so it can
 // point somewhere else later.
 const PLAYLIST = 'https://open.spotify.com/playlist/6oRtI1g6qD6iZHmDTNi3BB';
@@ -27,7 +27,7 @@ async function count(source: string): Promise<void> {
         payload: {
           website: UMAMI_WEBSITE_ID,
           hostname: 'recoveredfactory.net',
-          url: '/playlist',
+          url: '/playlist-2026',
           name: 'playlist_click',
           data: { source },
           language: 'en',
@@ -36,10 +36,10 @@ async function count(source: string): Promise<void> {
       }),
       signal: abort.signal,
     });
-    if (!res.ok) console.error('[playlist] umami_send_rejected', res.status);
+    if (!res.ok) console.error('[playlist-2026] umami_send_rejected', res.status);
     void res.body?.cancel().catch(() => {});
   } catch (err) {
-    console.error('[playlist] umami_send_failed', err instanceof Error ? err.name : typeof err);
+    console.error('[playlist-2026] umami_send_failed', err instanceof Error ? err.name : typeof err);
   } finally {
     clearTimeout(timer);
   }
